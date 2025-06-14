@@ -282,7 +282,7 @@ graph LR
 ```
 
 #### 시스템 응답:
-```json
+```
 ACTION:
 {
   "action": "update",
@@ -311,7 +311,7 @@ RESPONSE:
 ```
 
 #### 시스템 응답:
-```json
+```
 ACTION:
 {
   "action": "update",
@@ -344,7 +344,7 @@ RESPONSE:
 ```
 
 #### 시스템 응답:
-```json
+```
 ACTION:
 {
   "action": "suggest_time",
@@ -380,7 +380,7 @@ RESPONSE:
 ```
 
 #### 시스템 응답:
-```json
+```
 ACTION:
 {
   "action": "chat"
@@ -480,7 +480,7 @@ graph TB
 #### 1. **JSON 파싱 오류**
 
 **문제**: AI가 잘못된 JSON 형식으로 응답
-```json
+```
 // 잘못된 형식
 {"action": "update", "updates": {"title": "회의"}}  // 마지막 컴마
 
