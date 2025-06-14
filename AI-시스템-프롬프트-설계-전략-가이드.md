@@ -137,13 +137,7 @@ mindmap
 일정/회의 관련 요청이면 두 부분으로 나누어 응답:
 
 ACTION:
-```json
-{
-    "action": "update",
-    "updates": {"title": "값"},
-    "requires_confirmation": false
-}
-```
+{"action": "update", "updates": {"title": "값"}, "requires_confirmation": false}
 
 RESPONSE:
 ✅ 회의 제목을 변경했습니다!
@@ -182,8 +176,14 @@ RESPONSE:
 
 ### 회의 정보 변경 예시
 사용자: "회의 제목을 '월간 보고서 검토'로 바꿔줘"
-ACTION: {"action": "update", "updates": {"title": "월간 보고서 검토"}, "requires_confirmation": false}
-RESPONSE: ✅ 회의 제목을 '월간 보고서 검토'로 변경했습니다!
+ACTION: 
+{
+  "action": "update", 
+  "updates": {"title": "월간 보고서 검토"}, 
+  "requires_confirmation": false
+}
+RESPONSE: 
+✅ 회의 제목을 '월간 보고서 검토'로 변경했습니다!
 ```
 
 **설계 이유**: 구체적인 예시를 통한 응답 품질 일관성 확보
